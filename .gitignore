@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Entorno y Secretos (PROHIBIDO SUBIR ESTO)
+.env
+.env.local
+.env.*
+
+# Logs y Builds
+dist/
+build/
+*.log
+
+# Bases de datos locales
+*.sqlite
+supabase/.temp/
